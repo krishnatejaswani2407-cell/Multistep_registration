@@ -1,0 +1,817 @@
+body{
+  margin:0;
+  padding:0;
+  font-family:'Segoe UI',sans-serif;
+  background:linear-gradient(135deg,#717479,#1e293b,#334155);
+  min-height:100vh;
+}
+
+/* ---------- COMMON CONTAINER ---------- */
+
+.container{
+  width:450px;
+  margin:70px auto;
+  background:rgba(255,255,255,0.10);
+  backdrop-filter:blur(18px);
+  padding:45px;
+  border-radius:30px;
+  text-align:center;
+  box-shadow:
+  0 20px 50px rgba(0,0,0,0.45);
+  border:1px solid rgba(255,255,255,0.15);
+  animation:fadeIn .6s ease;
+}
+
+.title{
+  color:white;
+  font-size:56px;
+  margin-bottom:35px;
+  font-weight:800;
+  letter-spacing:1px;
+}
+
+/* ---------- INPUTS ---------- */
+
+.input-box{
+  width:92%;
+  padding:14px;
+  margin:12px 0;
+  border:none;
+  border-radius:12px;
+  background:#f1f5f9;
+  font-size:16px;
+  outline:none;
+  transition:0.3s;
+}
+
+.input-box:focus{
+  transform:scale(1.02);
+  box-shadow:0px 0px 10px #38bdf8;
+}
+
+.select-box{
+  width:98%;
+  padding:14px;
+  margin:12px 0;
+  border:none;
+  border-radius:12px;
+  background:#f1f5f9;
+  font-size:16px;
+}
+
+/* ---------- BUTTONS ---------- */
+
+.btn{
+  background:linear-gradient(
+    135deg,
+    #2563eb,
+    #38bdf8
+  );
+
+  color:white;
+
+  border:none;
+
+  padding:14px 34px;
+
+  border-radius:14px;
+
+  cursor:pointer;
+
+  margin-top:18px;
+
+  font-size:17px;
+
+  font-weight:700;
+
+  transition:all .35s ease;
+}
+
+.btn:hover{
+
+  transform:
+  translateY(-4px)
+  scale(1.03);
+
+  box-shadow:
+  0 10px 25px
+  rgba(56,189,248,.55);
+}
+
+
+
+/* ---------- NAVBAR ---------- */
+
+.navbar{
+
+  background:
+  rgba(255,255,255,.08);
+
+  backdrop-filter:blur(15px);
+
+  padding:18px 40px;
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  border-radius:0 0 25px 25px;
+
+  box-shadow:
+  0 8px 25px rgba(0,0,0,.25);
+}
+
+.navbar h2{
+  color:white;
+  font-size:32px;
+}
+
+.logout-btn{
+  background:linear-gradient(to right,#ef4444,#dc2626);
+  color:white;
+  border:none;
+  padding:12px 22px;
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.logout-btn:hover{
+  transform:scale(1.05);
+}
+
+/* ---------- DASHBOARD ---------- */
+
+.dashboard{
+  padding:20px;
+}
+
+.dashboard-title{
+
+  text-align:center;
+
+  color:white;
+
+  font-size:70px;
+
+  margin:45px 0;
+
+  font-weight:800;
+
+  text-shadow:
+  0 0 20px rgba(56,189,248,.4);
+}
+
+.card-container{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  align-items:flex-start;
+  gap:30px;
+  margin-top:30px;
+}
+
+/* ---------- EVENT CARDS ---------- */
+
+.event-card{
+
+  width:330px;
+  min-height:420px;
+
+  background:
+  rgba(255,255,255,0.10);
+
+  backdrop-filter:blur(18px);
+
+  color:white;
+
+  padding:30px;
+
+  border-radius:28px;
+
+  text-align:center;
+
+  transition:.4s;
+
+  border:
+  1px solid rgba(255,255,255,.15);
+
+  box-shadow:
+  0 12px 35px rgba(0,0,0,.35);
+
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+}
+
+.event-card:hover{
+
+  transform:
+  translateY(-12px)
+  scale(1.02);
+
+  box-shadow:
+  0 18px 40px rgba(0,0,0,.45);
+}
+
+
+.event-card h2{
+  font-size:38px;
+  margin-bottom:15px;
+  color:#38bdf8;
+}
+
+.event-card p{
+  font-size:18px;
+  color:#e2e8f0;
+}
+
+.event-card h3{
+  margin-top:18px;
+  font-size:24px;
+}
+
+/* ---------- ADMIN FORM ---------- */
+
+.admin-form{
+
+  width:600px;
+
+  background:
+  rgba(255,255,255,.10);
+
+  backdrop-filter:blur(18px);
+
+  padding:40px;
+
+  margin:40px auto;
+
+  border-radius:30px;
+
+  text-align:center;
+
+  box-shadow:
+  0 15px 35px rgba(0,0,0,.35);
+
+  border:
+  1px solid rgba(255,255,255,.15);
+}
+.admin-form h2{
+  color:white;
+  font-size:40px;
+  margin-bottom:20px;
+}
+
+/* ---------- REGISTRATION FORM ---------- */
+
+/* ---------- REGISTRATION FORM CARD ---------- */
+
+.step-container{
+  width:450px;
+  margin:70px auto;
+  padding:45px;
+  border-radius:25px;
+
+  background:rgba(255,255,255,0.12);
+  backdrop-filter:blur(15px);
+
+  box-shadow:
+  0px 10px 35px rgba(0,0,0,0.4);
+
+  border:1px solid rgba(255,255,255,0.15);
+
+  text-align:center;
+
+  animation:fadeIn 0.5s ease;
+}
+
+.step-container h1{
+  color:white;
+  font-size:48px;
+  margin-bottom:10px;
+  font-weight:700;
+}
+
+.step-container h2{
+  color:#38bdf8;
+  margin-bottom:30px;
+  font-size:34px;
+}
+
+.step-container input{
+  width:90%;
+  padding:14px;
+  margin:14px 0;
+
+  border:none;
+  outline:none;
+
+  border-radius:12px;
+
+  background:#f8fafc;
+
+  font-size:16px;
+
+  transition:0.3s;
+}
+
+.step-container input:focus{
+  transform:scale(1.02);
+
+  box-shadow:
+  0px 0px 12px rgba(56,189,248,0.8);
+}
+
+.step-container button{
+  margin-top:20px;
+
+  padding:13px 32px;
+
+  border:none;
+
+  border-radius:12px;
+
+  background:linear-gradient(
+  to right,
+  #2563eb,
+  #38bdf8
+  );
+
+  color:white;
+
+  font-size:17px;
+
+  font-weight:600;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+.step-container button:hover{
+  transform:translateY(-3px);
+
+  box-shadow:
+  0px 8px 18px rgba(56,189,248,0.5);
+}
+
+/* ---------- ANIMATION ---------- */
+
+@keyframes fadeIn{
+
+from{
+  opacity:0;
+  transform:translateY(20px);
+}
+
+to{
+  opacity:1;
+  transform:translateY(0px);
+}
+
+}
+
+.payment-select{
+  width:96%;
+  padding:14px;
+  margin-top:15px;
+
+  border:none;
+  outline:none;
+
+  border-radius:12px;
+
+  background:#f8fafc;
+
+  font-size:16px;
+
+  cursor:pointer;
+}
+/* ---------- RESPONSIVE ---------- */
+
+@media(max-width:768px){
+
+.container,
+.admin-form,
+.step-container{
+  width:90%;
+  padding:25px;
+}
+
+.dashboard-title{
+  font-size:45px;
+}
+
+.event-card{
+  width:90%;
+}
+
+.navbar h2{
+  font-size:24px;
+}
+}
+
+/* ---------- HOME PAGE ---------- */
+
+.home-container{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.home-card{
+
+  width:650px;
+
+  padding:70px;
+
+  text-align:center;
+
+  border-radius:30px;
+
+  background:
+  rgba(255,255,255,.10);
+
+  backdrop-filter:blur(20px);
+
+  box-shadow:
+  0 20px 50px rgba(0,0,0,.45);
+
+  border:
+  1px solid rgba(255,255,255,.15);
+
+  animation:fadeIn .6s ease;
+}
+
+.home-title{
+
+  color:white;
+
+  font-size:64px;
+
+  font-weight:800;
+
+  margin-bottom:15px;
+
+  text-shadow:
+  0 0 25px rgba(255,255,255,.15);
+}
+
+.home-subtitle{
+  color:#cbd5e1;
+  font-size:20px;
+  margin-bottom:40px;
+}
+
+.home-buttons{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  flex-wrap:wrap;
+}
+
+.home-buttons .btn{
+  min-width:180px;
+}
+
+@media(max-width:768px){
+
+  .home-card{
+    width:90%;
+    padding:35px;
+  }
+
+  .home-title{
+    font-size:40px;
+  }
+
+  .home-buttons{
+    flex-direction:column;
+    align-items:center;
+  }
+}
+
+.home-features{
+
+  display:grid;
+
+  grid-template-columns:repeat(2,1fr);
+
+  gap:15px;
+
+  margin:35px 0;
+}
+
+.feature-card{
+
+  background:rgba(255,255,255,0.08);
+
+  padding:15px;
+
+  border-radius:15px;
+
+  color:white;
+
+  font-size:16px;
+
+  font-weight:600;
+
+  transition:0.3s;
+
+  border:1px solid rgba(255,255,255,0.1);
+}
+
+.feature-card:hover{
+
+  transform:translateY(-4px);
+
+  background:rgba(56,189,248,0.15);
+}
+
+.tech-stack{
+
+  margin-top:35px;
+
+  color:#cbd5e1;
+
+  font-size:14px;
+
+  letter-spacing:1px;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+::-webkit-scrollbar{
+  width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+  background:#38bdf8;
+  border-radius:20px;
+}
+
+/* USER DASHBOARD ENHANCEMENTS */
+
+.user-header{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.event-count{
+  color:#cbd5e1;
+  font-size:20px;
+  margin-top:-15px;
+}
+
+.event-icon{
+  font-size:50px;
+  margin-bottom:10px;
+}
+
+.event-details{
+  margin-top:20px;
+}
+
+.event-details h3{
+  font-size:22px;
+  margin:12px 0;
+}
+
+.register-btn{
+  width:100%;
+  margin-top:25px;
+  padding:15px;
+  border:none;
+  border-radius:14px;
+  background:linear-gradient(
+    135deg,
+    #2563eb,
+    #38bdf8
+  );
+  color:white;
+  font-size:18px;
+  font-weight:700;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.register-btn:hover{
+  transform:translateY(-4px);
+  box-shadow:
+  0 12px 25px rgba(56,189,248,.5);
+}
+
+.event-card:hover{
+  border:1px solid #38bdf8;
+  box-shadow:
+  0 20px 45px rgba(56,189,248,.25);
+}
+
+/* ========================================= */
+/* REGISTER EVENT PROFESSIONAL UI */
+/* ========================================= */
+
+.progress-bar{
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  margin:25px 0 35px;
+}
+
+.circle{
+
+  width:42px;
+
+  height:42px;
+
+  border-radius:50%;
+
+  background:rgba(255,255,255,0.2);
+
+  color:white;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  font-weight:700;
+
+  transition:0.3s;
+}
+
+.circle.active{
+
+  background:#38bdf8;
+
+  box-shadow:
+  0 0 15px rgba(56,189,248,0.7);
+}
+
+.line{
+
+  width:60px;
+
+  height:4px;
+
+  background:rgba(255,255,255,0.2);
+}
+
+.summary-box{
+
+  margin-top:25px;
+
+  padding:20px;
+
+  border-radius:15px;
+
+  background:
+  rgba(255,255,255,0.08);
+
+  text-align:left;
+
+  color:white;
+
+  border:
+  1px solid rgba(255,255,255,0.12);
+}
+
+.summary-box h3{
+
+  text-align:center;
+
+  color:#38bdf8;
+
+  margin-bottom:15px;
+}
+
+.summary-box p{
+
+  margin:10px 0;
+
+  font-size:16px;
+}
+
+.success-card{
+
+  background:
+  rgba(34,197,94,0.15);
+
+  border:
+  1px solid rgba(34,197,94,0.4);
+
+  padding:20px;
+
+  margin-bottom:25px;
+
+  border-radius:18px;
+
+  animation:fadeIn .5s ease;
+}
+
+.success-card h2{
+
+  color:#22c55e !important;
+
+  margin-bottom:10px;
+}
+
+.success-card p{
+
+  color:white;
+
+  font-size:16px;
+}
+
+/* Registration Page Enhancement */
+
+.step-container{
+
+  width:520px;
+
+  padding:50px;
+}
+
+.step-container button{
+
+  min-width:180px;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+  .progress-bar{
+
+    transform:scale(.85);
+  }
+
+  .summary-box{
+
+    padding:15px;
+  }
+
+  .step-container{
+
+    width:90%;
+  }
+}
+
+.event-actions{
+  display:flex;
+  justify-content:center;
+  gap:12px;
+  margin-top:20px;
+}
+
+.event-actions .btn,
+.event-actions .logout-btn{
+  min-width:110px;
+}
+
+.event-actions{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:12px;
+  margin-top:20px;
+}
+
+.event-actions button{
+  width:120px;
+  height:50px;
+  border:none;
+  border-radius:12px;
+  font-size:18px;
+  font-weight:700;
+  cursor:pointer;
+}
+
+.edit-btn{
+  background:linear-gradient(
+    135deg,
+    #2563eb,
+    #38bdf8
+  );
+  color:white;
+}
+
+.delete-btn{
+  background:linear-gradient(
+    135deg,
+    #ef4444,
+    #dc2626
+  );
+  color:white;
+}
